@@ -52,13 +52,6 @@ A web-based car rental reservation and management system built with Laravel.
 - UI/UX Design
 - Software Engineering
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rifaldibayu12&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifaldibayu12&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
 ---
 
 <p align="center">
