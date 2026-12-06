@@ -44,11 +44,6 @@ A web-based car rental reservation and management system built with Laravel.
 
 **Technologies:** Laravel, PHP, MySQL, JavaScript, Bootstrap.
 
-### 🤖 SIAK Ticketing Chatbot
-A helpdesk chatbot project designed to support administrative users with FAQ-based assistance and AI integration.
-
-**Technologies:** Laravel, PHP, MySQL, AI Integration.
-
 ## 📚 Currently Learning
 
 - Full-Stack Web Development
