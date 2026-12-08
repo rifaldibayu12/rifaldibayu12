@@ -100,13 +100,15 @@ The platform provides centralized information about RPTRA locations, allowing vi
 
 <p align="left">
   <a href="mailto:emailkamu@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="Gmail" />
   </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/usernamekamu/">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="40" height="40" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/usernamekamu/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://github.com/rifaldibayu12">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" height="40" alt="Instagram" />
   </a>
 </p>
 
