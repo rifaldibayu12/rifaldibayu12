@@ -103,8 +103,8 @@ The platform provides centralized information about RPTRA locations, allowing vi
     <img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="Gmail" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/usernamekamu/">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="40" height="40" alt="LinkedIn" />
+  <a href="https://github.com/rifaldibayu12">
+    <img src="https://cdn.simpleicons.org/github/181717" width="40" height="40" alt="GitHub" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/usernamekamu/">
